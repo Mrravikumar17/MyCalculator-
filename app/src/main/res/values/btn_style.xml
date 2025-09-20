@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalculatorButton" parent="Widget.MaterialComponents.ExtendedFloatingActionButton">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:layout_margin">12dp</item>
+    </style>
+
+    <!-- You can even create more specific styles if needed -->
+    <style name="CalculatorButton.Operator" parent="CalculatorButton">
+        <item name="android:backgroundTint">#01579B</item> <!-- Example operator color -->
+    </style>
+
+    <style name="CalculatorButton.Number" parent="CalculatorButton">
+        <item name="android:backgroundTint">#F57F17</item> <!-- Example number color -->
+    </style>
+
+
+</resources>

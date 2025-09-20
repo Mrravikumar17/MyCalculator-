@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="calculator_button_background_light_gray">#806A6A</color>
+    <color name="calculator_button_c_background">#BC431D</color>
+    <color name="calculator_button_bracket_background">#574F49</color>
+    <color name="calculator_button_operator_background">#01579B</color>
+    <color name="calculator_button_number_background">#F57F17</color>
+    <color name="calculator_button_number_darker_background">#FF6F00</color>
+    <color name="calculator_button_ac_background">#C8CD4219</color>
+    <color name="calculator_button_equals_background">#BF360C</color>
+</resources>
